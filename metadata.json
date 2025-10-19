@@ -1,0 +1,7 @@
+{
+  "name": "Clemência AI",
+  "description": "Um aplicativo de conversão de texto em fala e chatbot de IA, criado como um presente para Clemência, para ajudar na comunicação e oferecer uma companhia digital amigável.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
